@@ -1,0 +1,93 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+.enc h1 {
+  padding: 50px;
+  font-size: 100px;
+}
+body {
+  font-family: "Story Script", sans-serif;
+  background-color: white;
+}
+.misnotas {
+  padding: 50px;
+  border-radius: 50px;
+}
+.contenedor-de-notas {
+  display: flex;
+  flex-wrap: wrap;
+  /* Distribuye las notas a lo largo del contenedor */
+  gap: 30px;
+  padding: 50px;
+  padding-top: 20px;
+}
+.misnotas button {
+  cursor: pointer;
+  height: 30px;
+  width: 30px;
+  background-color: white;
+  border-radius: 30px;
+}
+.nota-cuadro {
+  border: 1px solid #ccc;
+  padding: 15px;
+  margin-top: 20px;
+  border-radius: 30px;
+  background-color: #ffffe0;
+  box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1);
+  width: 200px;
+  position: relative;
+  width: 200px;
+  min-height: 200px;
+}
+
+.btn-eliminar {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background-color: #ff6347;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  width: 25px;
+  height: 25px;
+  line-height: 25px;
+  text-align: center;
+  font-size: 14px;
+  font-weight: bold;
+  opacity: 0.8;
+  transition: opacity 0.2s;
+}
+.btn-eliminar:hover {
+  opacity: 1;
+}
+
+.nota-texto {
+  width: 100%;
+  min-height: 100px;
+  padding: 10px;
+  border: none;
+  resize: none;
+  font-family: inherit;
+  box-sizing: border-box;
+  background-color: transparent;
+}
+
+.Notas-contenedor {
+  padding: 50px;
+}
+.nota-texto:focus {
+  outline: none;
+}
+
+.nota-fecha {
+  text-align: right;
+  font-size: 0.8em;
+  color: #555;
+  margin-top: 5px;
+  border-top: 1px dashed #ccc;
+  padding-top: 5px;
+}
